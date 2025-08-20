@@ -1,0 +1,143 @@
+[
+    {
+      "id": 1,
+      "title": "Stylish Leather Handbag",
+      "image": "https://cdn.pixabay.com/photo/2020/04/23/07/21/handbag-5077588_1280.jpg",
+      "description": "A chic leather handbag for everyday use.",
+      "price": 79.99
+    },
+    {
+      "id": 2,
+      "title": "Classic Wristwatch",
+      "image": "https://cdn.pixabay.com/photo/2017/03/18/19/18/clock-21553_1280.jpg",
+      "description": "Elegant wristwatch with leather strap.",
+      "price": 150.00
+    },
+    {
+      "id": 3,
+      "title": "Modern Desk Lamp",
+      "image": "https://cdn.pixabay.com/photo/2015/07/10/19/01/lamp-839168_1280.jpg",
+      "description": "Minimalist desk lamp with adjustable arm.",
+      "price": 45.50
+    },
+    {
+      "id": 4,
+      "title": "Wireless Earbuds",
+      "image": "https://cdn.pixabay.com/photo/2018/08/28/13/37/earbuds-3638797_1280.jpg",
+      "description": "Noise-cancelling wireless earbuds with charging case.",
+      "price": 99.99
+    },
+    {
+      "id": 5,
+      "title": "Espresso Coffee Maker",
+      "image": "https://cdn.pixabay.com/photo/2015/09/02/12/38/coffee-920220_1280.jpg",
+      "description": "Compact espresso machine with milk frother.",
+      "price": 249.00
+    },
+    {
+      "id": 6,
+      "title": "Mountain Bike Helmet",
+      "image": "https://cdn.pixabay.com/photo/2017/08/06/10/47/helmet-2598024_1280.jpg",
+      "description": "Durable helmet with ventilation and visor.",
+      "price": 65.00
+    },
+    {
+      "id": 7,
+      "title": "Ceramic Vase",
+      "image": "https://cdn.pixabay.com/photo/2016/11/30/18/14/white-1872675_1280.jpg",
+      "description": "Handmade ceramic vase with matte finish.",
+      "price": 35.99
+    },
+    {
+      "id": 8,
+      "title": "Yoga Mat",
+      "image": "https://cdn.pixabay.com/photo/2017/08/08/13/35/yoga-2618035_1280.jpg",
+      "description": "Eco-friendly non-slip yoga mat.",
+      "price": 29.99
+    },
+    {
+      "id": 9,
+      "title": "Stainless Steel Water Bottle",
+      "image": "https://cdn.pixabay.com/photo/2015/11/04/15/47/bottle-1016781_1280.jpg",
+      "description": "Insulated water bottle keeps drinks cold or hot.",
+      "price": 22.50
+    },
+    {
+      "id": 10,
+      "title": "Wireless Gaming Mouse",
+      "image": "https://cdn.pixabay.com/photo/2014/05/03/01/03/mouse-336190_1280.jpg",
+      "description": "High precision wireless mouse with RGB lighting.",
+      "price": 59.99
+    },
+    {
+      "id": 11,
+      "title": "Retro Sunglasses",
+      "image": "https://cdn.pixabay.com/photo/2016/11/29/06/15/sunglasses-1860485_1280.jpg",
+      "description": "Classic UV400 protection sunglasses.",
+      "price": 25.00
+    },
+    {
+      "id": 12,
+      "title": "Bamboo Cutting Board",
+      "image": "https://cdn.pixabay.com/photo/2018/01/03/21/49/cutting-3065137_1280.jpg",
+      "description": "Sustainable bamboo board with juice groove.",
+      "price": 18.75
+    },
+    {
+      "id": 13,
+      "title": "Smart Home Speaker",
+      "image": "https://cdn.pixabay.com/photo/2019/01/23/18/11/speaker-3944828_1280.jpg",
+      "description": "Voice-controlled smart speaker.",
+      "price": 89.99
+    },
+    {
+      "id": 14,
+      "title": "Gaming Keyboard",
+      "image": "https://cdn.pixabay.com/photo/2017/08/07/15/36/keyboard-2600490_1280.jpg",
+      "description": "Mechanical keyboard with customizable keys.",
+      "price": 120.00
+    },
+    {
+      "id": 15,
+      "title": "Vintage Camera",
+      "image": "https://cdn.pixabay.com/photo/2016/11/23/14/45/memorandum-1851173_1280.jpg",
+      "description": "Classic film camera for collectors.",
+      "price": 150.50
+    },
+    {
+      "id": 16,
+      "title": "Running Shoes",
+      "image": "https://cdn.pixabay.com/photo/2016/11/19/20/21/whitetail-1846536_1280.jpg",
+      "description": "Lightweight running shoes for daily training.",
+      "price": 89.99
+    },
+    {
+      "id": 17,
+      "title": "Leather Wallet",
+      "image": "https://cdn.pixabay.com/photo/2015/03/26/09/39/credit-card-690084_1280.jpg",
+      "description": "Slim leather wallet with RFID protection.",
+      "price": 45.00
+    },
+    {
+      "id": 18,
+      "title": "Desk Plant",
+      "image": "https://cdn.pixabay.com/photo/2016/06/15/19/47/plant-1450355_1280.jpg",
+      "description": "Low-maintenance potted desk plant.",
+      "price": 15.00
+    },
+    {
+      "id": 19,
+      "title": "Bluetooth Headphones",
+      "image": "https://cdn.pixabay.com/photo/2019/10/10/23/27/headphones-4536619_1280.jpg",
+      "description": "Over-ear headphones with noise cancellation.",
+      "price": 99.00
+    },
+    {
+      "id": 20,
+      "title": "Travel Backpack",
+      "image": "https://cdn.pixabay.com/photo/2017/08/07/12/05/backpack-2606303_1280.jpg",
+      "description": "Durable backpack with multiple compartments.",
+      "price": 65.49
+    }
+  ]
+  
